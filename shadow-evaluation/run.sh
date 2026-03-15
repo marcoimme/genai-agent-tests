@@ -1,0 +1,1 @@
+uv run --with openai --with numpy --with python-dotenv python run_regression.py
